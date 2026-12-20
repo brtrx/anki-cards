@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Self-test for grammar_check.py, without Java or LanguageTool.
 
-    python fr/verbs-intermediate/tools/test_grammar_check.py
+    python fr/tools/test_grammar_check.py
 
 A stub HTTP server answers /v2/check in LanguageTool's JSON format, so the
 client side (requests, offset → word mapping, category filtering, ignore list,
@@ -69,6 +69,7 @@ def test_client_against_stub() -> None:
         (tmp / "ignore.yaml").write_text("ignore:\n  - id: 02-039\n    rule: STUB_IGNORED\n    reason: test\n")
         report = tmp / "GRAMMAR.md"
         rc = grammar_check.main(["--url", f"http://127.0.0.1:{srv.server_port}",
+                                 "--deck", str(grammar_check.FR / "verbs-intermediate"),
                                  "--ignore", str(tmp / "ignore.yaml"), "--report", str(report)])
         out = report.read_text()
         assert rc == 0

@@ -1,0 +1,132 @@
+deck:
+  number: 4
+  slug: conditionnel
+  title: "Conditionnel présent"
+  tense: conditionnel
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Future stems ser- / aur- + imparfait endings: je serais, j'aurais,
+    nous serions, nous aurions…
+    These are the auxiliaries of the conditionnel passé — j'aurais dû,
+    tu aurais pu, je serais venu — so half the sentences use them that way.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "je serais"
+    en: "I would be"
+    sentence: "Je {{serais}} ravi de vous aider."
+    sentence_en: "I'd be delighted to help you."
+    use: main
+    note: "Conditional = future stem **ser-** + imparfait ending *-ais*. *serais* (would) vs *serai* (will)."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu serais"
+    en: "you would be (tu)"
+    sentence: "Si tu avais pris le train, tu {{serais}} déjà là."
+    sentence_en: "If you'd taken the train, you'd be here already."
+    use: main
+    note: "A past condition with a result *now* (*déjà là*): si + plus-que-parfait → conditionnel présent."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il serait"
+    en: "he would be"
+    sentence: "Ce {{serait}} dommage de rater ça."
+    sentence_en: "It would be a shame to miss that."
+    use: main
+    note: "*ce serait dommage de…* = it would be a shame to…"
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous serions"
+    en: "we would be"
+    sentence: "Sans la grève, nous {{serions}} partis à l'heure."
+    sentence_en: "Without the strike, we would have left on time."
+    use: aux
+    note: "Auxiliary: *nous serions partis* is the conditionnel passé of *partir* — conditional of être + participle."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous seriez"
+    en: "you would be (vous)"
+    sentence: "Vous {{seriez}} libre jeudi après-midi ?"
+    sentence_en: "Would you be free on Thursday afternoon?"
+    use: main
+    note: "The conditional makes questions polite. *vous* of politeness to one person, so *libre* is singular."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils seraient"
+    en: "they would be"
+    sentence: "Si on les avait invités, ils {{seraient}} venus."
+    sentence_en: "If we'd invited them, they would have come."
+    use: aux
+    note: "Auxiliary: si + plus-que-parfait → conditionnel passé (*ils seraient venus*)."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'aurais"
+    en: "I would have"
+    sentence: "{{J'aurais}} dû partir plus tôt."
+    sentence_en: "I should have left earlier."
+    use: aux
+    note: "Auxiliary: *j'aurais dû* (conditionnel passé of *devoir*) = 'should have'. One of the most useful phrases in French."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu aurais"
+    en: "you would have (tu)"
+    sentence: "Tu {{aurais}} un stylo, s'il te plaît ?"
+    sentence_en: "Would you have a pen, please?"
+    use: main
+    note: "Polite request with the conditional: *tu aurais…?* / *vous auriez…?*"
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il aurait"
+    en: "he would have"
+    sentence: "Selon la presse, il y {{aurait}} trois blessés."
+    sentence_en: "According to the press, three people have reportedly been injured."
+    use: main
+    note: "*il y aurait* = there would be — and, in the news, 'there are reportedly' (the journalistic conditional for unconfirmed facts)."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous aurions"
+    en: "we would have"
+    sentence: "Nous {{aurions}} besoin de votre signature ici."
+    sentence_en: "We would need your signature here."
+    use: main
+    note: "*aurions* (conditionnel) vs *aurons* (futur) vs *avions* (imparfait): one letter apart."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous auriez"
+    en: "you would have (vous)"
+    sentence: "Vous {{auriez}} pu me prévenir !"
+    sentence_en: "You could have warned me!"
+    use: aux
+    note: "Auxiliary: *vous auriez pu* (conditionnel passé of *pouvoir*) = 'could have' — a reproach."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils auraient"
+    en: "they would have"
+    sentence: "Avec plus de temps, ils {{auraient}} gagné."
+    sentence_en: "With more time, they would have won."
+    use: aux
+    note: "Auxiliary: *ils auraient gagné* is the conditionnel passé of *gagner*."

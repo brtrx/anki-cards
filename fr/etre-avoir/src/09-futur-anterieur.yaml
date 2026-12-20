@@ -1,0 +1,131 @@
+deck:
+  number: 9
+  slug: futur-anterieur
+  title: "Futur antérieur"
+  tense: futur-anterieur
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Futur of AVOIR + été / eu: j'aurai été, tu auras été… · j'aurai eu, tu auras eu…
+    "will have been / will have had" — and also a guess about the past
+    (il aura eu un empêchement = something must have come up).
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "j'aurai été"
+    en: "I will have been"
+    sentence: "Quand tu reviendras, {{j'aurai été}} opéré."
+    sentence_en: "By the time you come back, I'll have had my operation."
+    use: passive
+    note: "Passive futur antérieur: *j'aurai été opéré* = I will have been operated on."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu auras été"
+    en: "you will have been (tu)"
+    sentence: "Tu {{auras été}} le seul à ne pas venir !"
+    sentence_en: "You'll have been the only one not to come!"
+    use: main
+    note: "*le seul à* + infinitive = the only one to."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il aura été"
+    en: "he will have been"
+    sentence: "Il {{aura été}} retardé par la circulation."
+    sentence_en: "He must have been held up by the traffic."
+    use: passive
+    note: "Futur antérieur of **probability**: a guess about the past (= *il a sans doute été retardé*)."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous aurons été"
+    en: "we will have been"
+    sentence: "Nous {{aurons été}} les derniers à le savoir."
+    sentence_en: "We'll have been the last to know."
+    use: main
+    note: "*le dernier à* + infinitive = the last to."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous aurez été"
+    en: "you will have been (vous)"
+    sentence: "Merci, vous {{aurez été}} d'une grande aide."
+    sentence_en: "Thank you, you'll have been a great help."
+    use: main
+    note: "A common, slightly formal way to thank someone at the end of a conversation."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils auront été"
+    en: "they will have been"
+    sentence: "D'ici là, les travaux {{auront été}} terminés."
+    sentence_en: "By then, the work will have been finished."
+    use: passive
+    note: "*d'ici là* = by then. Passive futur antérieur."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'aurai eu"
+    en: "I will have had"
+    sentence: "Dès que {{j'aurai eu}} sa réponse, je te la transmettrai."
+    sentence_en: "As soon as I've had his reply, I'll pass it on to you."
+    use: main
+    note: "*dès que* + futur antérieur where English uses the present perfect."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu auras eu"
+    en: "you will have had (tu)"
+    sentence: "Quand tu {{auras eu}} ton diplôme, que feras-tu ?"
+    sentence_en: "When you've got your degree, what will you do?"
+    use: main
+    note: "*avoir son diplôme* = to get one's degree / qualification."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il aura eu"
+    en: "he will have had"
+    sentence: "Il {{aura eu}} un empêchement de dernière minute."
+    sentence_en: "Something must have come up at the last minute."
+    use: main
+    note: "Futur antérieur of probability again: a guess about why he isn't here."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous aurons eu"
+    en: "we will have had"
+    sentence: "Une fois que nous {{aurons eu}} les clés, nous emménagerons."
+    sentence_en: "Once we've got the keys, we'll move in."
+    use: main
+    note: "*une fois que* + futur antérieur. *emménager* = to move in (*déménager* = to move out / move house)."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous aurez eu"
+    en: "you will have had (vous)"
+    sentence: "Vous {{aurez eu}} de la chance, finalement !"
+    sentence_en: "You'll have been lucky in the end!"
+    use: main
+    note: "*finalement* = in the end (not 'finally' in the sense of 'at last', which is *enfin*)."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils auront eu"
+    en: "they will have had"
+    sentence: "Ils {{auront eu}} le temps de visiter Rome avant de rentrer."
+    sentence_en: "They'll have had time to visit Rome before coming home."
+    use: main
+    note: "*avant de* + infinitive when the subject is the same."

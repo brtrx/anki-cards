@@ -1,0 +1,130 @@
+deck:
+  number: 11
+  slug: subjonctif-passe
+  title: "Subjonctif passé"
+  tense: subjonctif-passe
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Subjonctif of AVOIR + été / eu: que j'aie été, que tu aies été… · que j'aie eu, que tu aies eu…
+    After bien que, je suis content que, je doute que… when the action is already over.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "que j'aie été"
+    en: "(that) I have been"
+    sentence: "Bien que {{j'aie été}} malade, j'ai passé l'examen."
+    sentence_en: "Although I was ill, I sat the exam."
+    use: main
+    note: "*bien que* + subjunctive. *passer un examen* = to sit an exam (passing it is *réussir*)."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "que tu aies été"
+    en: "(that) you have been (tu)"
+    sentence: "Je suis désolé que tu {{aies été}} déçu."
+    sentence_en: "I'm sorry you were disappointed."
+    use: main
+    note: "Emotion (*désolé que*) → subjunctive; *passé* because the disappointment has already happened."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "qu'il ait été"
+    en: "(that) he has been"
+    sentence: "Il est possible qu'il {{ait été}} retardé."
+    sentence_en: "He may have been delayed."
+    use: passive
+    note: "*il est possible que* + subjunctive. Passive: *ait été retardé*."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "que nous ayons été"
+    en: "(that) we have been"
+    sentence: "Je ne pense pas que nous {{ayons été}} impolis."
+    sentence_en: "I don't think we were rude."
+    use: main
+    note: "Negative *penser que* → subjunctive. **ayons** — no *i*."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "que vous ayez été"
+    en: "(that) you have been (vous)"
+    sentence: "Je suis content que vous {{ayez été}} là pour elle."
+    sentence_en: "I'm glad you were there for her."
+    use: main
+    note: "*être là pour quelqu'un* = to be there for someone."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "qu'ils aient été"
+    en: "(that) they have been"
+    sentence: "Je doute qu'ils {{aient été}} au courant."
+    sentence_en: "I doubt they knew about it."
+    use: main
+    note: "*être au courant (de)* = to know about / to be in the loop."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "que j'aie eu"
+    en: "(that) I have had"
+    sentence: "Il est dommage que {{j'aie eu}} si peu de temps."
+    sentence_en: "It's a shame I had so little time."
+    use: main
+    note: "*il est dommage que* + subjunctive. (With the same subject twice, French prefers an infinitive: *je regrette d'avoir eu…*)"
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "que tu aies eu"
+    en: "(that) you have had (tu)"
+    sentence: "Je suis contente que tu {{aies eu}} ton bac !"
+    sentence_en: "I'm so glad you passed your baccalauréat!"
+    use: main
+    note: "*le bac* = the French school-leaving exam; *avoir son bac* = to pass it."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "qu'il ait eu"
+    en: "(that) he has had"
+    sentence: "C'est le pire hiver qu'il y {{ait eu}} depuis vingt ans."
+    sentence_en: "It's the worst winter there's been for twenty years."
+    use: main
+    note: "A superlative (*le pire… que*) is followed by the subjunctive: *qu'il y ait eu*."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "que nous ayons eu"
+    en: "(that) we have had"
+    sentence: "Il faut que nous {{ayons eu}} une réponse avant vendredi."
+    sentence_en: "We must have had a reply by Friday."
+    use: main
+    note: "Subjonctif passé for something that must be done by a deadline."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "que vous ayez eu"
+    en: "(that) you have had (vous)"
+    sentence: "Je suis désolé que vous {{ayez eu}} des problèmes avec votre commande."
+    sentence_en: "I'm sorry you had problems with your order."
+    use: main
+    note: "A standard customer-service sentence."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "qu'ils aient eu"
+    en: "(that) they have had"
+    sentence: "Bien qu'ils {{aient eu}} peu de temps, ils ont tout fini."
+    sentence_en: "Although they had little time, they finished everything."
+    use: main
+    note: "*bien que* + subjunctive, passé because the shortage of time is over."

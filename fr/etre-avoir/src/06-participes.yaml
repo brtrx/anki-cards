@@ -1,0 +1,92 @@
+deck:
+  number: 6
+  slug: participes
+  title: "Participles & past infinitive — the bridge to compound tenses"
+  tense: participe-passe
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    été and eu are the keys to every compound tense that follows:
+    auxiliary + été / eu. And être's compound forms use AVOIR:
+    j'ai été, ayant été, avoir été — never *je suis été*. été never agrees.
+    Also: étant (being), ayant (having), ayant été / ayant eu, avoir été / avoir eu.
+
+notes:
+  - id: 1
+    verb: être
+    tense: participe-present
+    fr: "étant"
+    en: "being"
+    sentence: "{{Étant}} en retard, j'ai pris un taxi."
+    sentence_en: "Being late, I took a taxi."
+    use: main
+    note: "*étant* — one of only three irregular present participles (with *ayant* and *sachant*)."
+
+  - id: 2
+    verb: avoir
+    tense: participe-present
+    fr: "ayant"
+    en: "having"
+    sentence: "{{Ayant}} peu de temps, je serai bref."
+    sentence_en: "Having little time, I'll be brief."
+    use: main
+    note: "*ayant* — irregular. Used on its own, it gives a reason (= *comme j'ai*)."
+
+  - id: 3
+    verb: être
+    tense: participe-passe
+    fr: "été"
+    en: "been"
+    sentence: "Elle a toujours {{été}} très gentille avec moi."
+    sentence_en: "She has always been very kind to me."
+    use: main
+    note: "**été** never changes — no agreement, ever (*elle a été*, *ils ont été*). It also means 'summer'."
+
+  - id: 4
+    verb: avoir
+    tense: participe-passe
+    fr: "eu"
+    en: "had"
+    sentence: "Il n'a jamais {{eu}} de chance."
+    sentence_en: "He's never been lucky."
+    use: main
+    note: "**eu** is pronounced like the letter *u* /y/, not like *euh*. *avoir de la chance* = to be lucky."
+
+  - id: 5
+    verb: être
+    tense: participe-passe-compose
+    fr: "ayant été"
+    en: "having been"
+    sentence: "{{Ayant été}} malade toute la semaine, elle n'est pas venue."
+    sentence_en: "Having been ill all week, she didn't come."
+    use: main
+    note: "être's compound forms use **avoir**: *ayant été* — never *étant été*."
+
+  - id: 6
+    verb: avoir
+    tense: participe-passe-compose
+    fr: "ayant eu"
+    en: "having had"
+    sentence: "{{Ayant eu}} un empêchement, il a annulé la réunion."
+    sentence_en: "As something had come up, he cancelled the meeting."
+    use: main
+    note: "*un empêchement* = something that stops you doing what you'd planned."
+
+  - id: 7
+    verb: être
+    tense: infinitif-passe
+    fr: "avoir été"
+    en: "to have been"
+    sentence: "Après {{avoir été}} absent un mois, il a beaucoup de travail."
+    sentence_en: "After being away for a month, he has a lot of work."
+    use: main
+    note: "*après* + past infinitive: après **avoir été** (again avoir, not être)."
+
+  - id: 8
+    verb: avoir
+    tense: infinitif-passe
+    fr: "avoir eu"
+    en: "to have had"
+    sentence: "Merci d'{{avoir eu}} la patience de m'écouter."
+    sentence_en: "Thank you for having the patience to listen to me."
+    use: main
+    note: "*merci de* + past infinitive thanks someone for something already done."
