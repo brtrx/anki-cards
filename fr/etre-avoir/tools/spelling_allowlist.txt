@@ -1,0 +1,17 @@
+# Words the spell-checkers don't know but which are correct.
+# One per line, case-insensitive.
+
+[fr]
+# proper nouns and acronyms
+Paul
+Rome
+GPS
+
+[en]
+# the (tu) / (vous) markers that make English → French unambiguous
+tu
+vous
+# British English / loanwords
+satnav
+centre
+baccalauréat

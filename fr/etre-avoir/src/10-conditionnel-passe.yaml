@@ -1,0 +1,131 @@
+deck:
+  number: 10
+  slug: conditionnel-passe
+  title: "Conditionnel passé"
+  tense: conditionnel-passe
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Conditionnel of AVOIR + été / eu: j'aurais été, tu aurais été… · j'aurais eu, tu aurais eu…
+    "would have been / would have had": regrets, unreal pasts (si + plus-que-parfait),
+    and unconfirmed news (les voleurs auraient été arrêtés).
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "j'aurais été"
+    en: "I would have been"
+    sentence: "{{J'aurais été}} ravi de venir, mais j'étais malade."
+    sentence_en: "I'd have been delighted to come, but I was ill."
+    use: main
+    note: "*j'aurais été* (would have been) vs *j'aurai été* (will have been) — the *s* changes everything."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu aurais été"
+    en: "you would have been (tu)"
+    sentence: "Tu {{aurais été}} fier de lui."
+    sentence_en: "You would have been proud of him."
+    use: main
+    note: "*être fier de quelqu'un* = to be proud of someone."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il aurait été"
+    en: "he would have been"
+    sentence: "Ça {{aurait été}} plus simple de prendre le train."
+    sentence_en: "It would have been simpler to take the train."
+    use: main
+    note: "*ça aurait été* / *ç'aurait été* (written) = it would have been."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous aurions été"
+    en: "we would have been"
+    sentence: "Sans GPS, nous {{aurions été}} perdus."
+    sentence_en: "Without satnav, we would have been lost."
+    use: main
+    note: "*sans* + noun can replace a *si* clause: sans GPS = si nous n'avions pas eu de GPS."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous auriez été"
+    en: "you would have been (vous)"
+    sentence: "Vous {{auriez été}} surpris par le prix."
+    sentence_en: "You'd have been surprised by the price."
+    use: main
+    note: "*surpris par* = surprised by."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils auraient été"
+    en: "they would have been"
+    sentence: "Selon la police, les voleurs {{auraient été}} arrêtés à la frontière."
+    sentence_en: "According to the police, the thieves were reportedly arrested at the border."
+    use: passive
+    note: "Journalistic conditional: unconfirmed news. Passive: *auraient été arrêtés*."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'aurais eu"
+    en: "I would have had"
+    sentence: "Si j'étais parti plus tôt, {{j'aurais eu}} mon train."
+    sentence_en: "If I'd left earlier, I'd have caught my train."
+    use: main
+    note: "si + plus-que-parfait → conditionnel passé. *avoir son train* (informal) = to catch one's train."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu aurais eu"
+    en: "you would have had (tu)"
+    sentence: "Tu {{aurais eu}} le temps de passer à la banque ?"
+    sentence_en: "Would you have had time to stop at the bank?"
+    use: main
+    note: "*passer à la banque* = to stop off at the bank."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il aurait eu"
+    en: "he would have had"
+    sentence: "Il y {{aurait eu}} une explosion dans le centre-ville."
+    sentence_en: "There has reportedly been an explosion in the town centre."
+    use: main
+    note: "*il y aurait eu* — journalistic conditional for news that isn't confirmed yet."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous aurions eu"
+    en: "we would have had"
+    sentence: "Avec un peu plus de chance, nous {{aurions eu}} des billets."
+    sentence_en: "With a bit more luck, we would have got tickets."
+    use: main
+    note: "*avoir des billets* = to get tickets."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous auriez eu"
+    en: "you would have had (vous)"
+    sentence: "Vous {{auriez eu}} froid sans manteau."
+    sentence_en: "You'd have been cold without a coat."
+    use: main
+    note: "*avoir froid* = to be cold (a person); *il fait froid* = it's cold (the weather)."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils auraient eu"
+    en: "they would have had"
+    sentence: "S'ils avaient écouté, ils {{n'auraient pas eu}} de problèmes."
+    sentence_en: "If they had listened, they wouldn't have had any problems."
+    use: main
+    note: "*ne… pas* goes around the auxiliary: *ils n'auraient pas eu*."

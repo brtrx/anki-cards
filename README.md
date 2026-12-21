@@ -7,12 +7,15 @@ in Git and every release is checked before it's built.
 | Subject | Deck | Level | Cards | Download |
 |---|---|---|---:|---|
 | 🇫🇷 French (`fr/`) | [French Verbs in Context](fr/verbs-intermediate/) — tenses, moods & verb forms in real sentences | B1–B2 | 488 | [`.apkg`](fr/verbs-intermediate/dist/French_Verbs_B1-B2.apkg) |
+| 🇫🇷 French (`fr/`) | [Être & avoir — every tense](fr/etre-avoir/) — both directions + sentence completion, the auxiliaries behind every compound tense | A2–B1 | 414 | [`.apkg`](fr/etre-avoir/dist/French_Etre_Avoir.apkg) |
 
 ## Layout
 
 ```
 <subject>/                    one folder per subject (ISO 639-1 code for languages: fr, es, de…)
   README.md                   index of that subject's decks
+  tools/                      tooling shared by that subject's decks (e.g. fr/tools: conjugation
+                              reference, LanguageTool runner)
   <deck-name>/
     README.md                 what's in it, how to study it, pedagogy, how it's checked
     src/*.yaml                the cards — the only files you edit by hand
@@ -32,9 +35,10 @@ settings and study advice.
 
 ```bash
 pip install -r requirements.txt
-python fr/verbs-intermediate/tools/test_verify.py   # self-test of the checker
-python fr/verbs-intermediate/tools/verify.py        # check every card
-python fr/verbs-intermediate/tools/build.py         # rebuild the .apkg files
+python fr/<deck>/tools/test_verify.py   # self-test of that deck's checker
+python fr/<deck>/tools/verify.py        # check every card
+python fr/<deck>/tools/build.py         # rebuild the .apkg files
+python fr/tools/grammar_check.py --fetch   # optional: LanguageTool over every French deck
 ```
 
 GitHub Actions runs the same checks on every push and pull request

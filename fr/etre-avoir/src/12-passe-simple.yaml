@@ -1,0 +1,120 @@
+deck:
+  number: 12
+  slug: passe-simple
+  title: "Passé simple — recognition only"
+  tense: passe-simple
+  cards: [fr-en]
+  description: |
+    For reading novels, history and fairy tales — you don't need to produce these.
+    être: je fus, tu fus, il fut, nous fûmes, vous fûtes, ils furent
+    avoir: j'eus, tu eus, il eut, nous eûmes, vous eûtes, ils eurent
+    French → English only: recognise the form, say what it means.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "je fus"
+    en: "I was (literary)"
+    sentence: "Je {{fus}} le premier à comprendre ce qui se passait."
+    sentence_en: "I was the first to understand what was happening."
+    note: "Everyday French would say *j'ai été* or *j'étais*."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu fus"
+    en: "you were (tu) (literary)"
+    sentence: "Tu {{fus}} longtemps mon seul ami."
+    sentence_en: "For a long time you were my only friend."
+    note: "The *tu* and *vous* forms of the passé simple are rare outside very literary writing."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il fut"
+    en: "he was (literary)"
+    sentence: "Ce {{fut}} une nuit terrible."
+    sentence_en: "It was a terrible night."
+    note: "*fut* (no circumflex) = passé simple; *fût* (with one) = imperfect subjunctive."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous fûmes"
+    en: "we were (literary)"
+    sentence: "Nous {{fûmes}} surpris par la tempête."
+    sentence_en: "We were caught out by the storm."
+    note: "-**âmes**, -**îmes**, -**ûmes** always mean *nous* in the passé simple."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous fûtes"
+    en: "you were (vous) (literary)"
+    sentence: "Vous {{fûtes}} admirable, madame."
+    sentence_en: "You were admirable, madam."
+    note: "-**âtes**, -**îtes**, -**ûtes** always mean *vous*."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils furent"
+    en: "they were (literary)"
+    sentence: "Ils {{furent}} heureux pendant de longues années."
+    sentence_en: "They were happy for many long years."
+    note: "-**rent** endings are always *ils/elles*."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'eus"
+    en: "I had (literary)"
+    sentence: "{{J'eus}} soudain une idée."
+    sentence_en: "Suddenly I had an idea."
+    note: "*eus*, *eut*, *eurent* are all pronounced with the sound /y/, like *eu*."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu eus"
+    en: "you had (tu) (literary)"
+    sentence: "Tu {{eus}} raison de partir."
+    sentence_en: "You were right to leave."
+    note: "*avoir raison* = to be right."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il eut"
+    en: "he had (literary)"
+    sentence: "Il y {{eut}} un long silence."
+    sentence_en: "There was a long silence."
+    note: "*il y eut* = passé simple of *il y a*."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous eûmes"
+    en: "we had (literary)"
+    sentence: "Nous {{eûmes}} beaucoup de mal à le croire."
+    sentence_en: "We found it very hard to believe."
+    note: "*avoir du mal à* + infinitive = to find it hard to."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous eûtes"
+    en: "you had (vous) (literary)"
+    sentence: "Vous {{eûtes}} tort de lui faire confiance."
+    sentence_en: "You were wrong to trust him."
+    note: "*avoir tort de* + infinitive = to be wrong to."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils eurent"
+    en: "they had (literary)"
+    sentence: "Ils vécurent heureux et {{eurent}} beaucoup d'enfants."
+    sentence_en: "They lived happily ever after and had lots of children."
+    note: "The classic fairy-tale ending (*vécurent* is the passé simple of *vivre*)."

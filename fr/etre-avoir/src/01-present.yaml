@@ -1,0 +1,132 @@
+deck:
+  number: 1
+  slug: present
+  title: "Présent"
+  tense: present
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    être: je suis, tu es, il est, nous sommes, vous êtes, ils sont
+    avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont
+    These are also the auxiliaries of the passé composé (j'ai mangé, je suis allé):
+    many of the sentences use them that way.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "je suis"
+    en: "I am"
+    sentence: "Je {{suis}} désolé, je ne peux pas venir ce soir."
+    sentence_en: "I'm sorry, I can't come tonight."
+    use: main
+    note: "*être désolé* = to be sorry. Careful: *je suis* is also the present of *suivre* (I follow)."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu es"
+    en: "you are (tu)"
+    sentence: "Tu {{es}} déjà rentré ?"
+    sentence_en: "Are you home already?"
+    use: aux
+    note: "Auxiliary: *tu es rentré* is the passé composé of *rentrer*, which takes être."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il est"
+    en: "he is"
+    sentence: "Il {{est}} midi : on va déjeuner ?"
+    sentence_en: "It's noon — shall we go and have lunch?"
+    use: main
+    note: "The time is told with *il est*: il est midi, il est trois heures."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous sommes"
+    en: "we are"
+    sentence: "Nous {{sommes}} arrivés hier soir."
+    sentence_en: "We arrived last night."
+    use: aux
+    note: "Auxiliary: *nous sommes arrivés* — with être, the participle agrees with the subject (arrivé**s**)."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous êtes"
+    en: "you are (vous)"
+    sentence: "Vous {{êtes}} d'accord avec moi ?"
+    sentence_en: "Do you agree with me?"
+    use: main
+    note: "*être d'accord* = to agree. vous **êtes**, with a circumflex."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils sont"
+    en: "they are"
+    sentence: "Ils {{sont}} en train de dîner."
+    sentence_en: "They're having dinner right now."
+    use: main
+    note: "*être en train de* + infinitive = to be in the middle of doing. Listen: *ils sont* /il sɔ̃/ vs *ils ont* /il zɔ̃/."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'ai"
+    en: "I have"
+    sentence: "{{J'ai}} faim, pas toi ?"
+    sentence_en: "I'm hungry, aren't you?"
+    use: main
+    note: "French *has* hunger where English *is* hungry: avoir faim, soif, peur, chaud, froid, sommeil, raison, tort."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu as"
+    en: "you have (tu)"
+    sentence: "Tu {{as}} vu mon téléphone quelque part ?"
+    sentence_en: "Have you seen my phone anywhere?"
+    use: aux
+    note: "Auxiliary: *tu as vu* is the passé composé of *voir*. Most verbs take avoir."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il a"
+    en: "he has"
+    sentence: "Il y {{a}} un problème avec ma réservation."
+    sentence_en: "There's a problem with my booking."
+    use: main
+    note: "*il y a* (there is / there are) is built on avoir — so it changes tense with it: il y avait, il y aura, il y a eu…"
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous avons"
+    en: "we have"
+    sentence: "Nous {{avons}} rendez-vous à dix heures."
+    sentence_en: "We have an appointment at ten."
+    use: main
+    note: "Liaison: nous_avons /nu za vɔ̃/. *avoir rendez-vous* = to have an appointment."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous avez"
+    en: "you have (vous)"
+    sentence: "Vous {{avez}} raison, je me suis trompé."
+    sentence_en: "You're right, I was wrong."
+    use: main
+    note: "*avoir raison / avoir tort* = to be right / to be wrong."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils ont"
+    en: "they have"
+    sentence: "Ils {{ont}} fini leurs devoirs."
+    sentence_en: "They've finished their homework."
+    use: aux
+    note: "Auxiliary: *ils ont fini* (passé composé). Don't mix up *ils ont* /il zɔ̃/ and *ils sont* /il sɔ̃/ — the liaison is the only difference you hear."

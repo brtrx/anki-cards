@@ -1,0 +1,130 @@
+deck:
+  number: 8
+  slug: plus-que-parfait
+  title: "Plus-que-parfait"
+  tense: plus-que-parfait
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Imparfait of AVOIR + été / eu: j'avais été, tu avais été… · j'avais eu, tu avais eu…
+    The past before the past: "I had been", "I had had".
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "j'avais été"
+    en: "I had been"
+    sentence: "{{J'avais été}} malade la veille, alors je suis resté à la maison."
+    sentence_en: "I had been ill the day before, so I stayed at home."
+    use: main
+    note: "*la veille* = the day before (seen from a past moment)."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu avais été"
+    en: "you had been (tu)"
+    sentence: "Tu m'avais dit que tu {{avais été}} déçu par le film."
+    sentence_en: "You'd told me you had been disappointed by the film."
+    use: main
+    note: "*déçu* (from *décevoir*) = disappointed — a false friend: 'deceived' is *trompé*."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il avait été"
+    en: "he had been"
+    sentence: "La maison {{avait été}} vendue avant notre arrivée."
+    sentence_en: "The house had been sold before we arrived."
+    use: passive
+    note: "Passive in the plus-que-parfait: *avait été* + participle; the participle agrees (*vendue*)."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous avions été"
+    en: "we had been"
+    sentence: "Nous {{avions été}} invités, mais nous ne sommes pas venus."
+    sentence_en: "We had been invited, but we didn't come."
+    use: passive
+    note: "Passive: *nous avions été invités* = we had been invited."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous aviez été"
+    en: "you had been (vous)"
+    sentence: "Vous {{aviez été}} prévenus du changement d'horaire ?"
+    sentence_en: "Had you been told about the change of schedule?"
+    use: passive
+    note: "*prévenir quelqu'un de quelque chose* = to let someone know about something."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils avaient été"
+    en: "they had been"
+    sentence: "Ils {{avaient été}} amis pendant vingt ans avant de se disputer."
+    sentence_en: "They had been friends for twenty years before they fell out."
+    use: main
+    note: "*se disputer* = to argue / to fall out."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'avais eu"
+    en: "I had had"
+    sentence: "{{J'avais eu}} une longue journée, alors je me suis couché tôt."
+    sentence_en: "I'd had a long day, so I went to bed early."
+    use: main
+    note: "English 'had had' = French *avais eu*."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu avais eu"
+    en: "you had had (tu)"
+    sentence: "Tu {{avais eu}} raison de te méfier."
+    sentence_en: "You had been right to be suspicious."
+    use: main
+    note: "*avoir raison de* + infinitive = to be right to. *se méfier* = to be wary."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il avait eu"
+    en: "he had had"
+    sentence: "Il y {{avait eu}} une coupure de courant pendant la nuit."
+    sentence_en: "There had been a power cut during the night."
+    use: main
+    note: "*il y avait eu* = there had been."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous avions eu"
+    en: "we had had"
+    sentence: "Nous {{avions eu}} de la chance avec la météo."
+    sentence_en: "We had been lucky with the weather."
+    use: main
+    note: "*avoir de la chance* = to be lucky, so 'had been lucky' = *avions eu de la chance*."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous aviez eu"
+    en: "you had had (vous)"
+    sentence: "Vous {{aviez eu}} des nouvelles de Paul avant son départ ?"
+    sentence_en: "Had you heard from Paul before he left?"
+    use: main
+    note: "*avoir des nouvelles de quelqu'un* = to hear from someone."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils avaient eu"
+    en: "they had had"
+    sentence: "Ils {{avaient eu}} le temps de tout ranger avant notre arrivée."
+    sentence_en: "They'd had time to tidy everything up before we arrived."
+    use: main
+    note: "*avoir le temps de* + infinitive = to have time to."

@@ -1,0 +1,198 @@
+deck:
+  number: 5
+  slug: subjonctif-imperatif
+  title: "Subjonctif présent & impératif"
+  tense: subjonctif
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Subjonctif: que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient
+                que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient
+    No i in soyons, soyez, ayons, ayez. These are the auxiliaries of the subjonctif passé.
+    Impératif — taken from the subjunctive: sois, soyons, soyez · aie, ayons, ayez.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "que je sois"
+    en: "(that) I am"
+    sentence: "Il faut que je {{sois}} à l'aéroport à six heures."
+    sentence_en: "I have to be at the airport at six."
+    use: main
+    note: "*il faut que* + subjunctive."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "que tu sois"
+    en: "(that) you are (tu)"
+    sentence: "Bien que tu {{sois}} arrivé en retard, tu peux entrer."
+    sentence_en: "Although you arrived late, you can come in."
+    use: aux
+    note: "Auxiliary: *que tu sois arrivé* is the subjonctif passé of *arriver*. *bien que* always takes the subjunctive."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "qu'il soit"
+    en: "(that) he is"
+    sentence: "Il est possible qu'il {{soit}} malade."
+    sentence_en: "He may be ill."
+    use: main
+    note: "*il est possible que* + subjunctive (but *il est probable que* + indicative)."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "que nous soyons"
+    en: "(that) we are"
+    sentence: "Il faut que nous {{soyons}} prêts à partir à midi."
+    sentence_en: "We need to be ready to leave at noon."
+    use: main
+    note: "**soyons** — no *i* after the *y* (never *soyions*)."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "que vous soyez"
+    en: "(that) you are (vous)"
+    sentence: "Je voudrais que vous {{soyez}} honnête avec moi."
+    sentence_en: "I'd like you to be honest with me."
+    use: main
+    note: "**soyez** — no *i*. *vous* of politeness to one person, so *honnête* is singular."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "qu'ils soient"
+    en: "(that) they are"
+    sentence: "Je doute qu'ils {{soient}} déjà partis."
+    sentence_en: "I doubt they've already left."
+    use: aux
+    note: "Auxiliary: *qu'ils soient partis* is the subjonctif passé of *partir*. Doubt → subjunctive."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "que j'aie"
+    en: "(that) I have"
+    sentence: "Il faut que {{j'aie}} mon passeport sur moi."
+    sentence_en: "I need to have my passport on me."
+    use: main
+    note: "Spelt **aie** in the subjunctive — not *ai* like the present."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "que tu aies"
+    en: "(that) you have (tu)"
+    sentence: "Je ne crois pas que tu {{aies}} compris."
+    sentence_en: "I don't think you've understood."
+    use: aux
+    note: "Auxiliary: *que tu aies compris* is the subjonctif passé of *comprendre*. Negative *croire* → subjunctive."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "qu'il ait"
+    en: "(that) he has"
+    sentence: "Bien qu'il y {{ait}} du soleil, il fait froid."
+    sentence_en: "Although it's sunny, it's cold."
+    use: main
+    note: "*qu'il y ait* is the subjunctive of *il y a*. Spelt **ait**, with a *t*."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "que nous ayons"
+    en: "(that) we have"
+    sentence: "Il faut que nous {{ayons}} une réponse avant lundi."
+    sentence_en: "We need to have an answer before Monday."
+    use: main
+    note: "**ayons** — no *i* (never *ayions*)."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "que vous ayez"
+    en: "(that) you have (vous)"
+    sentence: "J'ai peur que vous {{ayez}} raté le dernier train."
+    sentence_en: "I'm afraid you've missed the last train."
+    use: aux
+    note: "Auxiliary: *que vous ayez raté* is the subjonctif passé of *rater*. Fear (*avoir peur que*) → subjunctive."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "qu'ils aient"
+    en: "(that) they have"
+    sentence: "Je veux qu'ils {{aient}} le temps de se reposer."
+    sentence_en: "I want them to have time to rest."
+    use: main
+    note: "*vouloir que* + subjunctive when the subjects differ."
+
+  - id: 13
+    verb: être
+    tense: imperatif
+    person: 2s
+    fr: "sois"
+    en: "Be! (tu)"
+    sentence: "{{Sois}} prudent sur la route !"
+    sentence_en: "Be careful on the road!"
+    use: main
+    note: "The imperative of être comes from the subjunctive: **sois**, soyons, soyez."
+
+  - id: 14
+    verb: être
+    tense: imperatif
+    person: 1p
+    fr: "soyons"
+    en: "Let's be!"
+    sentence: "{{Soyons}} honnêtes : on a fait une erreur."
+    sentence_en: "Let's be honest: we made a mistake."
+    use: main
+    note: "*soyons* = let's be. Same form as the subjunctive, without *que*."
+
+  - id: 15
+    verb: être
+    tense: imperatif
+    person: 2p
+    fr: "soyez"
+    en: "Be! (vous)"
+    sentence: "{{Soyez}} patients, ça arrive."
+    sentence_en: "Be patient, it's coming."
+    use: main
+    note: "**soyez** — no *i*. Plural here, so *patients* takes an *s*."
+
+  - id: 16
+    verb: avoir
+    tense: imperatif
+    person: 2s
+    fr: "aie"
+    en: "Have! (tu)"
+    sentence: "{{Aie}} confiance en toi !"
+    sentence_en: "Have confidence in yourself!"
+    use: main
+    note: "**aie** — no *s* in the imperative (like the -er verbs: mange, va)."
+
+  - id: 17
+    verb: avoir
+    tense: imperatif
+    person: 1p
+    fr: "ayons"
+    en: "Let's have!"
+    sentence: "{{Ayons}} le courage de dire non."
+    sentence_en: "Let's have the courage to say no."
+    use: main
+    note: "*ayons* = let's have."
+
+  - id: 18
+    verb: avoir
+    tense: imperatif
+    person: 2p
+    fr: "ayez"
+    en: "Have! (vous)"
+    sentence: "{{N'ayez pas}} peur !"
+    sentence_en: "Don't be afraid!"
+    use: main
+    note: "*avoir peur* = to be afraid. The French version of Pope John Paul II's famous words at his inauguration in 1978 (he said them in Italian: « Non abbiate paura »)."

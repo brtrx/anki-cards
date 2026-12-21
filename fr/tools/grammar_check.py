@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Optional 4th check: run LanguageTool (French grammar & style) over every card.
+"""Optional extra check: run LanguageTool (French grammar & style) over every card.
 
-    python fr/verbs-intermediate/tools/grammar_check.py --fetch   # first time: downloads LanguageTool via Maven
-    python fr/verbs-intermediate/tools/grammar_check.py           # later runs
-    python fr/verbs-intermediate/tools/grammar_check.py --url http://localhost:8081   # use a server you already run
+    python fr/tools/grammar_check.py --fetch                      # all French decks; first run downloads LanguageTool
+    python fr/tools/grammar_check.py --deck fr/etre-avoir         # one deck
+    python fr/tools/grammar_check.py --url http://localhost:8081  # use a server you already run
+
+A deck takes part by providing tools/sentences.py with a function
+sentences() -> list of (card id, French text). Each deck gets its own report
+(<deck>/GRAMMAR.md) and its own ignore list (<deck>/tools/grammar_ignore.yaml).
 
 Needs Java 17+ and (for --fetch) Maven. LanguageTool runs as a local HTTP
 server on 127.0.0.1 that this script starts and stops. Cards are sent in
 batches of a few thousand characters (one card per paragraph) and every match
 is mapped back to its card by offset, so ~13 requests cover the whole deck. Nothing is
-sent to a web service. Results go to GRAMMAR.md; false positives can be
-silenced in tools/grammar_ignore.yaml (card id + rule id + a reason).
+sent to a web service. False positives can be silenced in the
+deck's tools/grammar_ignore.yaml (card id + rule id + a reason).
 
 Flags are advisory and never make the script fail. It exits non-zero only if
 LanguageTool itself could not be fetched, started or queried.
@@ -18,6 +22,7 @@ LanguageTool itself could not be fetched, started or queried.
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import socket
@@ -31,10 +36,8 @@ import urllib.request
 from collections import Counter
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from deckdata import ROOT, load_decks  # noqa: E402
-
 TOOLS = Path(__file__).resolve().parent
+FR = TOOLS.parent
 POM = TOOLS / "languagetool" / "pom.xml"
 DEFAULT_LIB = Path(os.environ.get("LT_LIB", Path.home() / ".cache" / "anki-cards" / "languagetool"))
 SERVER_CLASS = "org.languagetool.server.HTTPServer"
@@ -161,43 +164,56 @@ def load_ignores(path: Path) -> set[tuple[str, str]]:
     return {(str(e["id"]), str(e["rule"])) for e in (data.get("ignore") or [])}
 
 
-def run_checks(base_url: str, ignores: set[tuple[str, str]]) -> tuple[int, list[str], Counter]:
-    cards = [c for d in load_decks() for c in d.cards]
+def discover_decks() -> list[Path]:
+    return sorted(p.parent.parent for p in FR.glob("*/tools/sentences.py"))
+
+
+def load_sentences(deck: Path) -> list[tuple[str, str]]:
+    """Import <deck>/tools/sentences.py and return its (card id, text) pairs."""
+    path = deck / "tools" / "sentences.py"
+    spec = importlib.util.spec_from_file_location(f"sentences_{deck.name.replace('-', '_')}", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return [(str(uid), text) for uid, text in mod.sentences()]
+
+
+def run_checks(base_url: str, items: list[tuple[str, str]],
+               ignores: set[tuple[str, str]]) -> tuple[int, list[str], Counter]:
     rows, rules = [], Counter()
-    groups = batches(cards, lambda c: len(c.plain))
+    groups = batches(items, lambda it: len(it[1]))
     for i, group in enumerate(groups, 1):
         t0 = time.monotonic()
         starts, pos = [], 0
-        for c in group:
+        for _, text in group:
             starts.append(pos)
-            pos += u16len(c.plain) + u16len(SEP)
-        matches = check(base_url, SEP.join(c.plain for c in group)).get("matches", [])
+            pos += u16len(text) + u16len(SEP)
+        matches = check(base_url, SEP.join(text for _, text in group)).get("matches", [])
         kept = 0
         for m in matches:
             off, length = m.get("offset", 0), m.get("length", 0)
             j = next((k for k in range(len(group) - 1, -1, -1) if starts[k] <= off), None)
-            if j is None or off - starts[j] >= u16len(group[j].plain):
+            if j is None or off - starts[j] >= u16len(group[j][1]):
                 continue  # match on a separator, not on a card
-            c = group[j]
+            uid, text = group[j]
             rule = m.get("rule", {})
             rid, cat = rule.get("id", ""), rule.get("category", {}).get("id", "")
-            if cat in IGNORED_CATEGORIES or (c.uid, rid) in ignores:
+            if cat in IGNORED_CATEGORIES or (uid, rid) in ignores:
                 continue
-            flagged = u16_slice(c.plain, off - starts[j], length)
+            flagged = u16_slice(text, off - starts[j], length)
             repl = ", ".join(r.get("value", "") for r in m.get("replacements", [])[:3])
             rules[rid] += 1
             kept += 1
-            rows.append(f"- [ ] `{c.uid}` **{flagged}** — {m.get('message', '')} "
+            rows.append(f"- [ ] `{uid}` **{flagged}** — {m.get('message', '')} "
                         f"(rule `{rid}`{'; suggestion: ' + repl if repl else ''})  \n"
-                        f"  «{c.plain}»")
-        print(f"  batch {i}/{len(groups)}: {len(group)} cards, {kept} flags kept "
+                        f"  «{text}»")
+        print(f"  batch {i}/{len(groups)}: {len(group)} sentences, {kept} flags kept "
               f"({len(matches) - kept} filtered) in {time.monotonic() - t0:.1f}s", flush=True)
-    return len(cards), rows, rules
+    return len(items), rows, rules
 
 
 def write_report(path: Path, n: int, rows: list[str], rules: Counter) -> None:
     lines = ["# Grammar report (LanguageTool)", "",
-             "Generated by `tools/grammar_check.py` — advisory only. LanguageTool is good at agreement "
+             "Generated by `fr/tools/grammar_check.py` — advisory only. LanguageTool is good at agreement "
              "and spelling slips, weak on literary quotations and deliberate archaisms. For each item, "
              "either fix the card or add it to `tools/grammar_ignore.yaml` with a reason.", "",
              f"Sentences checked: {n} · Flags: {len(rows)}", ""]
@@ -212,22 +228,34 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--lib", type=Path, default=DEFAULT_LIB, help="folder of LanguageTool jars")
     ap.add_argument("--fetch", action="store_true", help="download LanguageTool with Maven first")
     ap.add_argument("--url", help="use an already-running LanguageTool server instead of starting one")
-    ap.add_argument("--ignore", type=Path, default=TOOLS / "grammar_ignore.yaml")
-    ap.add_argument("--report", type=Path, default=ROOT / "GRAMMAR.md")
+    ap.add_argument("--deck", type=Path, action="append",
+                    help="deck folder to check (repeatable); default: every fr/* deck with tools/sentences.py")
+    ap.add_argument("--ignore", type=Path, help="ignore list (single deck only; default <deck>/tools/grammar_ignore.yaml)")
+    ap.add_argument("--report", type=Path, help="report path (single deck only; default <deck>/GRAMMAR.md)")
     args = ap.parse_args(argv)
 
-    ignores = load_ignores(args.ignore)
+    decks = [d.resolve() for d in (args.deck or discover_decks())]
+    if (args.ignore or args.report) and len(decks) != 1:
+        ap.error("--ignore and --report need exactly one --deck")
+
+    def check_all(url: str) -> None:
+        for deck in decks:
+            print(f"{deck.name}:", flush=True)
+            ignores = load_ignores(args.ignore or deck / "tools" / "grammar_ignore.yaml")
+            n, rows, rules = run_checks(url, load_sentences(deck), ignores)
+            report = args.report or deck / "GRAMMAR.md"
+            write_report(report, n, rows, rules)
+            print(f"{deck.name}: {n} sentences checked, {len(rows)} flags → {report}", flush=True)
+
     if args.url:
-        n, rows, rules = run_checks(args.url, ignores)
+        check_all(args.url)
     else:
         if args.fetch or not any(args.lib.glob("language-fr-*.jar")):
             print(f"Fetching LanguageTool into {args.lib} …", flush=True)
             fetch(args.lib)
         print("Starting LanguageTool server …", flush=True)
         with LocalServer(args.lib) as server:
-            n, rows, rules = run_checks(server.url, ignores)
-    write_report(args.report, n, rows, rules)
-    print(f"{n} sentences checked, {len(rows)} flags → {args.report.name}")
+            check_all(server.url)
     return 0
 
 

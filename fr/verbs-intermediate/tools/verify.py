@@ -28,6 +28,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))  # shared French tools (conj)
 import conj  # noqa: E402
 from deckdata import BLANK_RE, MODES, ROOT, Card, load_decks  # noqa: E402
 

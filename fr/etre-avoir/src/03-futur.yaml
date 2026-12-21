@@ -1,0 +1,131 @@
+deck:
+  number: 3
+  slug: futur
+  title: "Futur simple"
+  tense: futur
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Stems ser- (être) and aur- (avoir) + -ai, -as, -a, -ons, -ez, -ont.
+    Also the auxiliaries of the futur antérieur: j'aurai fini, je serai parti.
+    Don't confuse je serai / j'aurai (will) with je serais / j'aurais (would).
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "je serai"
+    en: "I will be"
+    sentence: "Je {{serai}} là vers huit heures."
+    sentence_en: "I'll be there around eight."
+    use: main
+    note: "Future stem **ser-**. *je serai* (I will be) and *je serais* (I would be) sound almost the same."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu seras"
+    en: "you will be (tu)"
+    sentence: "Tu {{seras}} rentré avant minuit ?"
+    sentence_en: "Will you be home before midnight?"
+    use: aux
+    note: "Auxiliary: *tu seras rentré* is the futur antérieur of *rentrer* — 'will have got home'."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il sera"
+    en: "he will be"
+    sentence: "Ce {{sera}} prêt demain matin."
+    sentence_en: "It'll be ready tomorrow morning."
+    use: main
+    note: "*ce sera* = it will be. In speech you'll also hear *ça sera*."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous serons"
+    en: "we will be"
+    sentence: "Nous {{serons}} en vacances la semaine prochaine."
+    sentence_en: "We'll be on holiday next week."
+    use: main
+    note: "*être en vacances* = to be on holiday."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous serez"
+    en: "you will be (vous)"
+    sentence: "Quand vous {{serez}} arrivés, appelez-moi."
+    sentence_en: "When you've arrived, call me."
+    use: aux
+    note: "Auxiliary: futur antérieur (*vous serez arrivés*). After *quand*, French uses a future where English uses the present perfect."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils seront"
+    en: "they will be"
+    sentence: "Les résultats {{seront}} publiés lundi."
+    sentence_en: "The results will be published on Monday."
+    use: passive
+    note: "être + participle also makes the **passive**: *ils seront publiés* = they will be published."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'aurai"
+    en: "I will have"
+    sentence: "{{J'aurai}} trente ans en mars."
+    sentence_en: "I'll be thirty in March."
+    use: main
+    note: "Future stem **aur-**. Age uses avoir: English 'I'll be thirty' = *j'aurai trente ans*."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu auras"
+    en: "you will have (tu)"
+    sentence: "Quand tu {{auras}} fini, tu pourras sortir."
+    sentence_en: "When you've finished, you can go out."
+    use: aux
+    note: "Auxiliary: *tu auras fini* is the futur antérieur of *finir*."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il aura"
+    en: "he will have"
+    sentence: "Il y {{aura}} du monde ce soir."
+    sentence_en: "There'll be a crowd tonight."
+    use: main
+    note: "*il y aura* = there will be."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous aurons"
+    en: "we will have"
+    sentence: "Nous {{aurons}} besoin d'une voiture."
+    sentence_en: "We'll need a car."
+    use: main
+    note: "*avoir besoin de* = to need. *aurons* (futur) vs *aurions* (conditionnel) vs *avions* (imparfait)."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous aurez"
+    en: "you will have (vous)"
+    sentence: "Vous {{aurez}} le temps de passer nous voir ?"
+    sentence_en: "Will you have time to come and see us?"
+    use: main
+    note: "*passer voir quelqu'un* = to drop in on someone."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils auront"
+    en: "they will have"
+    sentence: "D'ici juin, ils {{auront}} terminé les travaux."
+    sentence_en: "By June, they'll have finished the work."
+    use: aux
+    note: "Auxiliary: *ils auront terminé* is the futur antérieur — done by a point in the future."

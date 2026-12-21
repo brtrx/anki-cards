@@ -20,24 +20,30 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
 
-      - name: Self-test — the checker must catch known mistakes
-        run: python fr/verbs-intermediate/tools/test_verify.py
+      - name: Self-test — the checkers must catch known mistakes
+        run: |
+          python fr/verbs-intermediate/tools/test_verify.py
+          python fr/etre-avoir/tools/test_verify.py
 
       - name: Self-test — grammar_check client (stub server, no Java needed)
-        run: python fr/verbs-intermediate/tools/test_grammar_check.py
+        run: python fr/tools/test_grammar_check.py
 
       - name: Verify every card (lint, conjugation, spelling)
-        run: python fr/verbs-intermediate/tools/verify.py --strict
+        run: |
+          python fr/verbs-intermediate/tools/verify.py --strict
+          python fr/etre-avoir/tools/verify.py --strict
 
       - name: Build packages
-        run: python fr/verbs-intermediate/tools/build.py
+        run: |
+          python fr/verbs-intermediate/tools/build.py
+          python fr/etre-avoir/tools/build.py
 
       - uses: actions/upload-artifact@v4
         with:
-          name: fr-verbs-intermediate
+          name: fr-decks
           path: |
-            fr/verbs-intermediate/dist/
-            fr/verbs-intermediate/VERIFICATION.md
+            fr/*/dist/
+            fr/*/VERIFICATION.md
 
   grammar:
     # Advisory: LanguageTool runs as a local server on the runner. Flags never fail
@@ -56,13 +62,17 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-          cache-dependency-path: fr/verbs-intermediate/tools/languagetool/pom.xml
+          cache-dependency-path: fr/tools/languagetool/pom.xml
       - run: pip install -r requirements.txt
-      - name: LanguageTool grammar check
-        run: python fr/verbs-intermediate/tools/grammar_check.py --fetch
-      - name: Show the report (run summary page and this log)
-        run: tee -a "$GITHUB_STEP_SUMMARY" < fr/verbs-intermediate/GRAMMAR.md
+      - name: LanguageTool grammar check (every French deck)
+        run: python fr/tools/grammar_check.py --fetch
+      - name: Show the reports (run summary page and this log)
+        run: |
+          for f in fr/*/GRAMMAR.md; do
+            echo "## ${f%/GRAMMAR.md}" | tee -a "$GITHUB_STEP_SUMMARY"
+            tee -a "$GITHUB_STEP_SUMMARY" < "$f"
+          done
       - uses: actions/upload-artifact@v4
         with:
-          name: grammar-report
-          path: fr/verbs-intermediate/GRAMMAR.md
+          name: grammar-reports
+          path: fr/*/GRAMMAR.md

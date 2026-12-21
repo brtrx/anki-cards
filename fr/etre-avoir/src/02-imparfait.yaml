@@ -1,0 +1,131 @@
+deck:
+  number: 2
+  slug: imparfait
+  title: "Imparfait"
+  tense: imparfait
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Stems ét- (être — its only irregular imparfait) and av- (avoir) + the
+    endings -ais, -ais, -ait, -ions, -iez, -aient.
+    Also the auxiliaries of the plus-que-parfait: j'avais fini, j'étais parti.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "j'étais"
+    en: "I was"
+    sentence: "Quand {{j'étais}} petit, je voulais être pompier."
+    sentence_en: "When I was little, I wanted to be a firefighter."
+    use: main
+    note: "Stem **ét-**: être is the only verb whose imparfait doesn't come from the *nous* form of the present."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu étais"
+    en: "you were (tu)"
+    sentence: "Tu {{étais}} déjà parti quand je suis arrivé."
+    sentence_en: "You'd already left when I arrived."
+    use: aux
+    note: "Auxiliary: *tu étais parti* is the plus-que-parfait of *partir* — imparfait of être + participle."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il était"
+    en: "he was"
+    sentence: "Il {{était}} une fois un roi très avare."
+    sentence_en: "Once upon a time there was a very miserly king."
+    use: main
+    note: "*Il était une fois* = once upon a time: fairy tales set the scene in the imparfait."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous étions"
+    en: "we were"
+    sentence: "Nous {{étions}} en vacances quand c'est arrivé."
+    sentence_en: "We were on holiday when it happened."
+    use: main
+    note: "Background state → imparfait; the event that happened → passé composé."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous étiez"
+    en: "you were (vous)"
+    sentence: "Vous {{étiez}} déjà rentrés à minuit ?"
+    sentence_en: "Had you already got home by midnight?"
+    use: aux
+    note: "Auxiliary: *vous étiez rentrés* is the plus-que-parfait of *rentrer*."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils étaient"
+    en: "they were"
+    sentence: "Les magasins {{étaient}} fermés à cause de la grève."
+    sentence_en: "The shops were closed because of the strike."
+    use: main
+    note: "*fermé* here is an adjective describing a state, so this is plain imparfait of être."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'avais"
+    en: "I had"
+    sentence: "En 2010, {{j'avais}} vingt ans."
+    sentence_en: "In 2010, I was twenty."
+    use: main
+    note: "Age uses avoir: j'ai trente ans, j'avais vingt ans."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu avais"
+    en: "you had (tu)"
+    sentence: "Tu {{avais}} raison : il a plu toute la journée."
+    sentence_en: "You were right: it rained all day."
+    use: main
+    note: "*avoir raison* = to be right, so English 'were right' is French *avais raison*."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il avait"
+    en: "he had"
+    sentence: "Il y {{avait}} beaucoup de monde au concert."
+    sentence_en: "There were lots of people at the concert."
+    use: main
+    note: "*il y avait* = there was / there were. *beaucoup de monde* = a lot of people."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous avions"
+    en: "we had"
+    sentence: "Nous {{avions}} réservé une table, mais le restaurant était complet."
+    sentence_en: "We had booked a table, but the restaurant was full."
+    use: aux
+    note: "Auxiliary: *nous avions réservé* is the plus-que-parfait of *réserver*. Compare *avions* (imparfait), *aurons* (futur), *aurions* (conditionnel)."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous aviez"
+    en: "you had (vous)"
+    sentence: "Vous {{aviez}} l'air fatigué hier."
+    sentence_en: "You looked tired yesterday."
+    use: main
+    note: "*avoir l'air* + adjective = to look / to seem."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils avaient"
+    en: "they had"
+    sentence: "Ils {{avaient}} déjà mangé quand nous sommes arrivés."
+    sentence_en: "They had already eaten when we arrived."
+    use: aux
+    note: "Auxiliary: *ils avaient mangé* is the plus-que-parfait of *manger*: an action finished before another past one."

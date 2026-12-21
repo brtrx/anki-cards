@@ -1,0 +1,131 @@
+deck:
+  number: 7
+  slug: passe-compose
+  title: "Passé composé"
+  tense: passe-compose
+  cards: [fr-en, en-fr, sentence]
+  description: |
+    Présent of AVOIR + été / eu: j'ai été, tu as été… · j'ai eu, tu as eu…
+    être takes avoir in its own compound tenses — never *je suis été*.
+    été never agrees. And note il y a eu = there was / there has been.
+
+notes:
+  - id: 1
+    verb: être
+    person: 1s
+    fr: "j'ai été"
+    en: "I have been / I was"
+    sentence: "{{J'ai été}} très surpris par sa réaction."
+    sentence_en: "I was very surprised by his reaction."
+    use: main
+    note: "être's passé composé uses **avoir**: *j'ai été* (never *je suis été*)."
+
+  - id: 2
+    verb: être
+    person: 2s
+    fr: "tu as été"
+    en: "you have been / you were (tu)"
+    sentence: "Tu {{as été}} génial ce soir !"
+    sentence_en: "You were brilliant tonight!"
+    use: main
+    note: "A completed, one-off judgement → passé composé (*tu étais génial* would describe how you used to be)."
+
+  - id: 3
+    verb: être
+    person: 3s
+    fr: "il a été"
+    en: "he has been / he was"
+    sentence: "Le vol {{a été}} annulé à cause du brouillard."
+    sentence_en: "The flight was cancelled because of the fog."
+    use: passive
+    note: "Passive in the passé composé: *a été* + participle. The participle agrees (*la réunion a été annulée*), *été* never does."
+
+  - id: 4
+    verb: être
+    person: 1p
+    fr: "nous avons été"
+    en: "we have been / we were"
+    sentence: "Nous {{avons été}} ravis de vous rencontrer."
+    sentence_en: "We were delighted to meet you."
+    use: main
+    note: "*ravi de* + infinitive = delighted to."
+
+  - id: 5
+    verb: être
+    person: 2p
+    fr: "vous avez été"
+    en: "you have been / you were (vous)"
+    sentence: "Vous {{avez été}} très patients, merci."
+    sentence_en: "You've been very patient, thank you."
+    use: main
+    note: "Plural *vous* here, so *patients* takes an *s* — but *été* stays the same."
+
+  - id: 6
+    verb: être
+    person: 3p
+    fr: "ils ont été"
+    en: "they have been / they were"
+    sentence: "Ils {{ont été}} les premiers à arriver."
+    sentence_en: "They were the first to arrive."
+    use: main
+    note: "*être le premier / la première à* + infinitive = to be the first to."
+
+  - id: 7
+    verb: avoir
+    person: 1s
+    fr: "j'ai eu"
+    en: "I have had / I had"
+    sentence: "{{J'ai eu}} de la chance : le train avait du retard."
+    sentence_en: "I was lucky: the train was late."
+    use: main
+    note: "*avoir de la chance* = to be lucky. Passé composé: j'ai **eu** (pronounced like *u*)."
+
+  - id: 8
+    verb: avoir
+    person: 2s
+    fr: "tu as eu"
+    en: "you have had / you had (tu)"
+    sentence: "Tu {{as eu}} ton permis du premier coup ?"
+    sentence_en: "Did you pass your driving test first time?"
+    use: main
+    note: "*avoir son permis* = to get one's driving licence. *du premier coup* = at the first attempt."
+
+  - id: 9
+    verb: avoir
+    person: 3s
+    fr: "il a eu"
+    en: "he has had / he had"
+    sentence: "Il y {{a eu}} un accident sur l'autoroute."
+    sentence_en: "There's been an accident on the motorway."
+    use: main
+    note: "*il y a eu* = the passé composé of *il y a*: there was / there has been."
+
+  - id: 10
+    verb: avoir
+    person: 1p
+    fr: "nous avons eu"
+    en: "we have had / we had"
+    sentence: "Nous {{avons eu}} beaucoup de mal à trouver un appartement."
+    sentence_en: "We had a lot of trouble finding a flat."
+    use: main
+    note: "*avoir du mal à* + infinitive = to have trouble doing."
+
+  - id: 11
+    verb: avoir
+    person: 2p
+    fr: "vous avez eu"
+    en: "you have had / you had (vous)"
+    sentence: "Vous {{avez eu}} peur pendant l'orage ?"
+    sentence_en: "Were you scared during the storm?"
+    use: main
+    note: "*avoir peur* = to be afraid; *j'ai eu peur* = I got a fright (a moment), *j'avais peur* = I was afraid (a state)."
+
+  - id: 12
+    verb: avoir
+    person: 3p
+    fr: "ils ont eu"
+    en: "they have had / they had"
+    sentence: "Ils {{ont eu}} un bébé en mai."
+    sentence_en: "They had a baby in May."
+    use: main
+    note: "*ils ont eu* /il zɔ̃ y/ — liaison on *ont*."

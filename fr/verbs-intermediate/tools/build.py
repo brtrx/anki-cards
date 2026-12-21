@@ -21,6 +21,7 @@ from pathlib import Path
 import genanki
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))  # shared French tools (conj)
 import conj  # noqa: E402
 from deckdata import BLANK_RE, ROOT, Card, Deck, load_decks, md, typo  # noqa: E402
 
