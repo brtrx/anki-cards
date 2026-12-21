@@ -85,7 +85,7 @@ Recommended deck options for *French::Être & avoir (every tense)*:
 | Setting | Value | Why |
 |---|---|---|
 | New cards/day | 12–15 | ≈ 4–5 weeks for the whole deck |
-| **Bury new siblings / Bury review siblings** | **on** | the three cards of one form never show up on the same day |
+| Bury new siblings / Bury review siblings | off (Anki's default) | a form's three cards can come up close together, so each one reinforces the others |
 | New card gather order | Deck | sub-decks arrive in order, 01 → 12 |
 
 Study from the parent deck so reviews from all unlocked tenses are mixed.
